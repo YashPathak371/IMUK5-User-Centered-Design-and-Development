@@ -14,5 +14,5 @@ I have successfully installed Git, configured my Git identity, and cloned the te
 This is my first practical exercise in Git version control.
 
 
-Hey this is the practical example I did on my own
+
 
